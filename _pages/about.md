@@ -83,9 +83,10 @@ redirect_from:
       <img src="{{ '/images/sketchfluid.jpg' | relative_url }}" alt="Controllable Fluid Motion Synthesis preview">
     </div>
     <div class="paper-box-text">
-      <span class="title">Controllable Fluid Motion Synthesis with Video Diffusion Model</span>
+      <a href="https://arxiv.org/abs/2612.24213" class="title">Controllable Fluid Motion Synthesis with Video Diffusion Model</a>
       <div class="authors"><strong>Hao Jin</strong>, Hengyuan Chang, Zhengyang Wang, Shaojun Hu, Haoran Xie*</div>
-      <div class="venue"><em><strong>Computational Visual Media (CVMJ)</strong>, 2026</em></div>
+      <div class="venue"><em><strong>Computational Visual Media (CVMJ)</strong>, accepted in November 2026</em></div>
+      <div class="links"><a href="https://arxiv.org/abs/2612.24213">[arXiv]</a></div>
     </div>
   </div>
 

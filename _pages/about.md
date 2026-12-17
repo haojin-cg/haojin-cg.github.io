@@ -44,6 +44,7 @@ redirect_from:
     <div class="news-year">
       <div class="news-year__label">2026</div>
       <div class="news-year__entries">
+        <div class="news-entry"><p>Our paper <a href="https://openreview.net/pdf?id=m98RSaPl9d">ScaffoldTree</a> was accepted at <strong>ICLR 2027</strong>.</p><time datetime="2026-12">Dec</time></div>
         <div class="news-entry"><p>Our paper was accepted by <strong>Computational Visual Media (CVMJ)</strong>.</p><time datetime="2026-11">Nov</time></div>
         <div class="news-entry"><p>Appointed as an Assistant Professor at JAIST.</p><time datetime="2026-10">Oct</time></div>
         <div class="news-entry"><p>Received my Ph.D. degree and was honored as an Outstanding Graduate.</p><time datetime="2026-09">Sept</time></div>
@@ -76,6 +77,18 @@ redirect_from:
       <p>† Equal contribution &nbsp;&middot;&nbsp; * Corresponding author</p>
     </div>
   </header>
+
+  <div class="paper-box">
+    <div class="paper-box-image">
+      <img src="{{ '/images/scaffoldtree.png' | relative_url }}" alt="ScaffoldTree 3D tree generation results" style="object-fit: contain;">
+    </div>
+    <div class="paper-box-text">
+      <a href="https://openreview.net/pdf?id=m98RSaPl9d" class="title">ScaffoldTree: Scaffold-to-Subtree Diffusion for 3D Tree Generation</a>
+      <div class="authors"><strong>Hao Jin</strong>, Tianyu Zhang, Xusheng Du, Shaojun Hu, Haoran Xie*</div>
+      <div class="venue"><em><strong>International Conference on Learning Representations (ICLR)</strong>, 2027</em></div>
+      <div class="links"><a href="https://openreview.net/pdf?id=m98RSaPl9d">[Paper]</a></div>
+    </div>
+  </div>
 
   <div class="paper-box">
     <div class="paper-box-image">

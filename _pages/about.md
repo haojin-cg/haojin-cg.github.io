@@ -80,6 +80,7 @@ redirect_from:
 
   <div class="paper-box">
     <div class="paper-box-image">
+      <div class="paper-rank paper-rank--ccf">CCF-A</div>
       <img src="{{ '/images/scaffoldtree.png' | relative_url }}" alt="ScaffoldTree 3D tree generation results" style="object-fit: contain;">
     </div>
     <div class="paper-box-text">
